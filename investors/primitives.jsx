@@ -37,7 +37,7 @@ function ContentsRail({ active }) {
 
       <div className="rail-cta">
         <a className="btn btn-primary btn-mono" href={CONTACT.inquiryMailto} style={{ minHeight: 40, textDecoration: "none" }}>Email support</a>
-        <a className="rail-back" href="https://decleanup.net">Main site</a>
+        <a className="rail-back" href="https://www.decleanup.net">Main site</a>
       </div>
     </aside>
   );
@@ -90,15 +90,15 @@ function Footer() {
             ["Email support", CONTACT.email],
           ]} />
           <FooterAcc title="Resources" links={[
-            ["Main site", "https://decleanup.net"],
-            ["Litepaper", "https://decleanup.net/litepaper"],
-            ["Tokenomics", "https://decleanup.net/tokenomics"],
-            ["Theory of change", "https://decleanup.net/toc"],
-            ["SDG alignment", "https://decleanup.net/sdg"],
-            ["User guide", "https://decleanup.net/#guide"],
-            ["Developer docs", "https://decleanup.net/docs"],
-            ["Terms of service", "https://decleanup.net/terms"],
-            ["Privacy policy", "https://decleanup.net/privacy"],
+            ["Main site", "https://www.decleanup.net"],
+            ["Litepaper", "https://www.decleanup.net/litepaper"],
+            ["Tokenomics", "https://www.decleanup.net/tokenomics"],
+            ["Theory of change", "https://www.decleanup.net/toc"],
+            ["SDG alignment", "https://www.decleanup.net/sdg"],
+            ["User guide", "https://www.decleanup.net/#guide"],
+            ["Developer docs", "https://www.decleanup.net/docs"],
+            ["Terms of service", "https://www.decleanup.net/terms"],
+            ["Privacy policy", "https://www.decleanup.net/privacy"],
           ]} />
           <FooterAcc title="Support" links={[
             ["$cDCU governance (Gardens)", "https://app.gardens.fund/gardens/42220/0x6068dfc4f2aeca09d8d5845896f3aa76d0fe6960"],

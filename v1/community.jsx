@@ -272,18 +272,18 @@ function SiteFooter() {
           </div>
 
           <FooterCol title="Resources" links={[
-            ["Litepaper", "https://decleanup.net/litepaper"],
-            ["Tokenomics", "https://decleanup.net/tokenomics"],
-            ["Theory of change", "https://decleanup.net/toc"],
-            ["SDG alignment", "sdg.html"],
+            ["Litepaper", "https://www.decleanup.net/litepaper"],
+            ["Tokenomics", "https://www.decleanup.net/tokenomics"],
+            ["Theory of change", "https://www.decleanup.net/toc"],
+            ["SDG alignment", "/sdg"],
             ["Publications", "https://paragraph.com/@decleanupnet"],
           ]} />
           <FooterCol title="Technical" links={[
             ["GitHub", "https://github.com/DeCleanup-Network"],
-            ["Dev docs", "https://decleanup.net/docs"],
-            ["User guide", "https://decleanup.net/userguide"],
-            ["Terms of service", "terms.html"],
-            ["Privacy policy", "privacy.html"],
+            ["Dev docs", "https://www.decleanup.net/docs"],
+            ["User guide", "https://www.decleanup.net/userguide"],
+            ["Terms of service", "/terms"],
+            ["Privacy policy", "/privacy"],
           ]} />
           <FooterCol title="Support" links={[
             ["$cDCU governance (Gardens)", "https://app.gardens.fund/gardens/42220/0x6068dfc4f2aeca09d8d5845896f3aa76d0fe6960"],
@@ -415,7 +415,7 @@ function SdgStrip() {
             <h3 className="plakat" style={{ fontSize: 28, margin: 0, letterSpacing: "0.02em" }}>
               Aligned with the United Nations <span style={{ color: "var(--green)" }}>SDGs</span>
             </h3>
-            <a className="meta" href="sdg.html" style={{ color: "var(--ink)", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8 }}>
+            <a className="meta" href="/sdg" style={{ color: "var(--ink)", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8 }}>
               FULL ALIGNMENT BRIEF
               <span style={{ fontFamily: "var(--f-mono)" }}>→</span>
             </a>

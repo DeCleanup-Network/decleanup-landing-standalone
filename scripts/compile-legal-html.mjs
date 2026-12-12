@@ -32,7 +32,6 @@ function tsxFragmentToHtml(raw) {
     .replace(/<\/LegalNote>/g, "</div>")
     .replace(/className="[^"]*"/g, 'class="legal-link"')
     .replace(/target="_blank"\s+rel="noopener noreferrer"/g, 'target="_blank" rel="noopener"')
-    .replace(/href="\/privacy"/g, 'href="privacy.html"')
     .replace(/&apos;/g, "'")
     .replace(/&quot;/g, '"')
     .replace(/\{\s*"\s*"\s*\}/g, " ")
@@ -49,18 +48,17 @@ function tsxFragmentToHtml(raw) {
     .replace(/<\/LegalNote>/g, "</div>")
     .replace(/className="[^"]*"/g, 'class="legal-link"')
     .replace(/target="_blank"\s+rel="noopener noreferrer"/g, 'target="_blank" rel="noopener"')
-    .replace(/href="\/privacy"/g, 'href="privacy.html"')
     .replace(/&apos;/g, "'")
     .replace(/&quot;/g, '"')
     .replace(/\{\s*"\s*"\s*\}/g, " ")
     .replace(/<code class="legal-link">/g, '<code class="legal-code">')
     .replace(
       /How we handle personal data on the Site will be described in a Privacy Policy when published \(for example at <strong>\/privacy<\/strong> on this domain\)\. Until then, treat any data you send us as handled only for the purpose you contacted us about\./,
-      'How we handle personal data on the Site is described in our <a href="privacy.html" class="legal-link">Privacy Policy</a>, which also covers the Base and Celo applications operated by DeCleanup Network.'
+      'How we handle personal data on the Site is described in our <a href="/privacy" class="legal-link">Privacy Policy</a>, which also covers the Base and Celo applications operated by DeCleanup Network.'
     )
     .replace(
       /Our Privacy Policy describes how we handle personal data when published \(for example at <strong>\/privacy<\/strong> on the deployed site or in project documentation\)\. Until a dedicated policy is linked here, contact us using the channels in Section 14\./,
-      'Our <a href="privacy.html" class="legal-link">Privacy Policy</a> describes how we handle personal data across the Site and the Celo Service. Questions: use the contact channels in Section 15 below.'
+      'Our <a href="/privacy" class="legal-link">Privacy Policy</a> describes how we handle personal data across the Site and the Celo Service. Questions: use the contact channels in Section 15 below.'
     );
 
   return `<section id="${id}" class="legal-section">

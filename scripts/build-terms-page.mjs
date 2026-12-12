@@ -42,16 +42,16 @@ const generalClauses = [
   clause(8, "Disclaimers", caps(`TO THE MAXIMUM EXTENT PERMITTED BY LAW: THE SITE IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SITE WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF HARMFUL COMPONENTS.`)),
   clause(9, "Limitation of liability", caps(`TO THE MAXIMUM EXTENT PERMITTED BY LAW: DECLEANUP AND ITS CONTRIBUTORS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, GOODWILL, OR OTHER INTANGIBLE LOSSES ARISING OUT OF OR RELATED TO YOUR USE OF THE SITE. OUR TOTAL LIABILITY FOR ANY CLAIM IS LIMITED TO THE GREATER OF (A) USD $100 OR (B) AMOUNTS YOU PAID US IN FEES IN THE TWELVE MONTHS BEFORE THE CLAIM. Some jurisdictions do not allow certain limitations; in those cases, the limitations apply to the fullest extent allowed.`)),
   clause(10, "Indemnity", `<p>You will defend and indemnify DeCleanup Network and its affiliates, contributors, and personnel against claims, damages, losses, and expenses (including reasonable attorneys' fees) arising from your use of the Site, your content, or your violation of these Terms or applicable law.</p>`),
-  clause(11, "Privacy", `<p>How we handle personal data is described in our ${link("privacy.html", "Privacy Policy")}, which also covers the Base and Celo applications operated by DeCleanup Network.</p>`),
+  clause(11, "Privacy", `<p>How we handle personal data is described in our ${link("/privacy", "Privacy Policy")}, which also covers the Base and Celo applications operated by DeCleanup Network.</p>`),
   clause(12, "Changes", `<p>We may update these Terms by posting a revised version with a new effective date. Continued use after the effective date constitutes acceptance.</p>`),
   clause(13, "Global users; law and disputes", `<p>DeCleanup Network is a global project. Mandatory consumer, contract, or privacy rights under the laws of your country of residence are not waived by anything here. For disputes, you and DeCleanup Network should first try good-faith resolution via the contact method below. If that fails, claims may be brought in courts or tribunals of competent jurisdiction under applicable law.</p>`),
-  clause(14, "Contact", `<p>Use the official support or legal contact published on ${link("https://decleanup.net", "decleanup.net")} or in linked applications.</p>`),
+  clause(14, "Contact", `<p>Use the official support or legal contact published on ${link("https://www.decleanup.net", "decleanup.net")} or in linked applications.</p>`),
 ];
 
 const baseIntro = `<p class="legal-major-scope">Section I applies to informational use of decleanup.net. This Section II governs your use of the Base Services. If there is a conflict, this section controls for those Services. Our smart contracts are upgradeable using the UUPS pattern to allow bug fixes, feature additions, and improvements while maintaining user data and balances.</p>`;
 
 const baseClauses = [
-  clause(1, "Introduction", `<p>These Terms govern your access to and use of DeCleanup Rewards on Base, including the Farcaster Mini App at ${link("https://miniapp.decleanup.net", "miniapp.decleanup.net")}. The Services enable users to document environmental cleanups, earn DCU points, claim $bDCU tokens, and participate in onchain verification and rewards. By using the Services, you agree to these Terms and our ${link("privacy.html", "Privacy Policy")}.</p>`),
+  clause(1, "Introduction", `<p>These Terms govern your access to and use of DeCleanup Rewards on Base, including the Farcaster Mini App at ${link("https://miniapp.decleanup.net", "miniapp.decleanup.net")}. The Services enable users to document environmental cleanups, earn DCU points, claim $bDCU tokens, and participate in onchain verification and rewards. By using the Services, you agree to these Terms and our ${link("/privacy", "Privacy Policy")}.</p>`),
   clause(2, "About the Services", `<p>DeCleanup Rewards on Base lets you: document cleanups through photo submissions; receive community verification; earn DCU points for cleanups, streaks, referrals, and verifications; claim $bDCU tokens; earn tRWI (dynamic NFTs) representing verified environmental impact; stake $bDCU to become a verifier; and access the app via Farcaster Mini App, the Base app, or a standard web browser. $bDCU is the liquid action token for DeCleanup Rewards on Base, deployed via Clanker. Token prices are determined by market forces and are not guaranteed by us. DeCleanup Rewards operates independently and is not affiliated with, endorsed by, or in partnership with Base, Coinbase, Farcaster, or Clanker.</p>`),
   clause(3, "Eligibility", `<p>You must be at least 18 years old, have legal capacity to enter these Terms, not be located in a jurisdiction where use is prohibited, and comply with all applicable laws.</p>`),
   clause(4, "Wallets and wallet connection", `<p>To use certain features, you must connect a cryptocurrency wallet. You are responsible for your wallet security and private keys. We do not store, access, or control your wallet or private keys. You are solely responsible for all transactions initiated through your wallet. Transactions on Base are irreversible. Your wallet must be connected to the Base network. When using the Farcaster Mini App, your wallet may be connected automatically through the Farcaster or Base client.</p>`),
@@ -67,7 +67,7 @@ const baseClauses = [
   clause(14, "Compliance with laws", `<p>You are solely responsible for compliance with all applicable laws in your jurisdiction, including sanctions, anti-money laundering, tax reporting, environmental regulations, data protection, and privacy laws.</p>`),
   clause(15, "Modifications and termination", `<p>We reserve the right to modify, suspend, or discontinue the Services at any time; adjust DCU point values, multipliers, or reward structures; modify staking requirements or verifier criteria; and change fees with reasonable notice. We may terminate or suspend your access immediately for breach of these Terms. Upon termination, onchain assets (tRWI, staked tokens) remain in your wallet according to contract terms.</p>`),
   clause(16, "Changes to Terms", `<p>We will notify you of material changes by posting updated Terms at ${link("https://miniapp.decleanup.net/terms", "miniapp.decleanup.net/terms")} and updating the effective date. Continued use constitutes acceptance.</p>`),
-  clause(17, "Contact", `<p>Website: ${link("https://decleanup.net", "decleanup.net")} · ${link("https://miniapp.decleanup.net", "miniapp.decleanup.net")} · Farcaster: ${link("https://farcaster.xyz/decleanupnet", "@decleanupnet")} · Telegram: ${link("https://t.me/DecentralizedCleanup", "t.me/DecentralizedCleanup")}</p>`),
+  clause(17, "Contact", `<p>Website: ${link("https://www.decleanup.net", "decleanup.net")} · ${link("https://miniapp.decleanup.net", "miniapp.decleanup.net")} · Farcaster: ${link("https://farcaster.xyz/decleanupnet", "@decleanupnet")} · Telegram: ${link("https://t.me/DecentralizedCleanup", "t.me/DecentralizedCleanup")}</p>`),
 ];
 
 const celoIntro = `<p class="legal-major-scope">Section I applies to informational use of decleanup.net. This Section III governs your use of the Celo Service. If there is a conflict, this section controls.</p>`;
@@ -84,10 +84,10 @@ const celoClauses = [
   clause(9, "Disclaimers", caps(`TO THE MAXIMUM EXTENT PERMITTED BY LAW: THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF HARMFUL COMPONENTS.`)),
   clause(10, "Limitation of liability", caps(`TO THE MAXIMUM EXTENT PERMITTED BY LAW: DECLEANUP AND ITS CONTRIBUTORS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, GOODWILL, OR OTHER INTANGIBLE LOSSES ARISING OUT OF OR RELATED TO YOUR USE OF THE SERVICE OR BLOCKCHAIN INTERACTIONS. OUR TOTAL LIABILITY FOR ANY CLAIM IS LIMITED TO THE GREATER OF (A) USD $100 OR (B) AMOUNTS YOU PAID US IN FEES IN THE TWELVE MONTHS BEFORE THE CLAIM. Some jurisdictions do not allow certain limitations; in those cases the limitations apply to the fullest extent allowed.`)),
   clause(11, "Indemnity", `<p>You will defend and indemnify DeCleanup Network and its affiliates, contributors, and personnel against claims, damages, losses, and expenses (including reasonable attorneys' fees) arising from your use of the Service, your content, or your violation of these Terms or applicable law.</p>`),
-  clause(12, "Privacy", `<p>Our ${link("privacy.html", "Privacy Policy")} describes how we handle personal data across the Site and the Celo Service.</p>`),
+  clause(12, "Privacy", `<p>Our ${link("/privacy", "Privacy Policy")} describes how we handle personal data across the Site and the Celo Service.</p>`),
   clause(13, "Changes", `<p>We may update these Terms by posting a revised version with a new effective date. Continued use after the effective date constitutes acceptance.</p>`),
   clause(14, "Global users; law and disputes", `<p>DeCleanup Network is a global project. Mandatory consumer, contract, or privacy rights under the laws of your country of residence stay in effect and are not waived by anything here. You must comply with all laws that apply to you. For any dispute, you and DeCleanup Network should first try to resolve it in good faith using the contact method below. If informal resolution fails, claims may be brought in courts or tribunals of competent jurisdiction under applicable law.</p>`),
-  clause(15, "Contact", `<p>Use the official support or legal contact published on ${link("https://decleanup.net", "decleanup.net")} or in the deployed application (for example footer links).</p><p>By using the Service, you acknowledge that you have read and understood these Terms.</p>`),
+  clause(15, "Contact", `<p>Use the official support or legal contact published on ${link("https://www.decleanup.net", "decleanup.net")} or in the deployed application (for example footer links).</p><p>By using the Service, you acknowledge that you have read and understood these Terms.</p>`),
 ];
 
 function section(id, badge, scope, metaHtml, clauses, extraBefore = "") {
@@ -103,7 +103,7 @@ function section(id, badge, scope, metaHtml, clauses, extraBefore = "") {
 const generalMeta = `<div class="legal-meta-card">
   <p><strong>Effective date:</strong> April 23, 2026<br />
   <strong>Operator:</strong> DeCleanup Network ("DeCleanup", "we", "us", "our")<br />
-  <strong>Covered services:</strong> The website at ${link("https://decleanup.net", "decleanup.net")}, including www.decleanup.net, and related pages, documentation, and community or support channels we operate (collectively, the "Site").</p>
+  <strong>Covered services:</strong> The website at ${link("https://www.decleanup.net", "decleanup.net")}, including www.decleanup.net, and related pages, documentation, and community or support channels we operate (collectively, the "Site").</p>
 </div>`;
 
 const baseMeta = `<div class="legal-meta-card"><p><strong>Last updated:</strong> May 2026</p></div>`;
@@ -129,12 +129,12 @@ const html = `<!doctype html>
 <title>Terms of Service - DeCleanup Network</title>
 <meta name="description" content="Terms of Service for decleanup.net, DeCleanup Rewards on Base, and the DeCleanup dApp on Celo." />
 <meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://decleanup.net/terms" />
+<link rel="canonical" href="https://www.decleanup.net/terms" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="DeCleanup Network" />
 <meta property="og:title" content="Terms of Service - DeCleanup Network" />
-<meta property="og:url" content="https://decleanup.net/terms" />
-<meta property="og:image" content="https://decleanup.net/og-image.jpg" />
+<meta property="og:url" content="https://www.decleanup.net/terms" />
+<meta property="og:image" content="https://www.decleanup.net/og-image.jpg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />

@@ -98,3 +98,8 @@
 
 ### Sixteenth-round — unified brand lockup on all subpages (2026-06-03)
 - **`scripts/doc-nav.mjs`** shared header/footer logo lockup (icon + wordmark PNGs) for all doc pages, legal pages, and investors. Replaced green “D” placeholders site-wide.
+
+### Canonical host = www.decleanup.net (2026-12-12)
+- **What:** every canonical, OG/Twitter URL, JSON-LD `@id`/`url`, sitemap `<loc>`, the robots `Sitemap:` line and absolute internal links switched from `https://decleanup.net` to `https://www.decleanup.net`. Generator scripts (`scripts/build-*.mjs`, `compile-legal-html.mjs`) emit the same. Relative links that 308-redirected under `cleanUrls` (`investors/`, `privacy.html`, `index.html`, `sdg.html`, `terms.html`) became clean root-absolute paths. Celo guide's `http://decleanup.net/user-guide` (404) now points at `/userguide`. Sitemap gained `/userguide` and `/docs`.
+- **Why:** Vercel serves the site on www and 308-redirects the apex, so the earlier canonicals all pointed at a redirect (Ahrefs Site Audit 10.12.2026: canonical → redirect ×9, 3XX in sitemap ×8, links to redirect ×15, one HTTP link, one 404 via redirect).
+- **Alternative rejected for now:** making the apex the Vercel primary domain (the 2026-06-03 note). It needs a Vercel dashboard change by the team and would also fix an Ahrefs project registered on the apex. It is still valid; if chosen, revert these URLs to the apex in the same deploy.

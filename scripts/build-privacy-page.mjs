@@ -319,7 +319,7 @@ ${ul([
     20,
     "changes",
     "CHANGES",
-    `<p>We may update this policy with a new effective date on ${link("https://decleanup.net/privacy", "decleanup.net/privacy")}. Material changes may be announced on the Site or in-app. Continued use after the effective date means you accept the updated policy.</p>`
+    `<p>We may update this policy with a new effective date on ${link("https://www.decleanup.net/privacy", "decleanup.net/privacy")}. Material changes may be announced on the Site or in-app. Continued use after the effective date means you accept the updated policy.</p>`
   ),
   section(
     21,
@@ -331,7 +331,7 @@ ${ul([
     <dt>Email</dt>
     <dd>${link(`mailto:${SUPPORT_EMAIL}`, SUPPORT_EMAIL)}</dd>
     <dt>Website</dt>
-    <dd>${link("https://decleanup.net", "decleanup.net")}</dd>
+    <dd>${link("https://www.decleanup.net", "decleanup.net")}</dd>
     <dt>Base app</dt>
     <dd>${link("https://miniapp.decleanup.net", "miniapp.decleanup.net")}</dd>
     <dt>Celo app</dt>
@@ -357,12 +357,12 @@ const html = `<!doctype html>
 <title>Privacy Policy - DeCleanup Network</title>
 <meta name="description" content="Privacy Policy for decleanup.net, DeCleanup Rewards on Base (Farcaster Mini App), and the DeCleanup dApp on Celo." />
 <meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://decleanup.net/privacy" />
+<link rel="canonical" href="https://www.decleanup.net/privacy" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="DeCleanup Network" />
 <meta property="og:title" content="Privacy Policy - DeCleanup Network" />
-<meta property="og:url" content="https://decleanup.net/privacy" />
-<meta property="og:image" content="https://decleanup.net/og-image.jpg" />
+<meta property="og:url" content="https://www.decleanup.net/privacy" />
+<meta property="og:image" content="https://www.decleanup.net/og-image.jpg" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
