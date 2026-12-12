@@ -157,7 +157,7 @@ function TokenSection() {
       </p>
       <div style={{ display: "flex", gap: 10, marginTop: 14, flexWrap: "wrap" }}>
         <a className="btn btn-ghost" href={CDCU_LINKS.governance} target="_blank" rel="noopener noreferrer" style={{ minHeight: 36 }}>Governance on Gardens ↗</a>
-        <a className="btn btn-ghost" href="https://decleanup.net/tokenomics" target="_blank" rel="noopener noreferrer" style={{ minHeight: 36 }}>Tokenomics ↗</a>
+        <a className="btn btn-ghost" href="https://www.decleanup.net/tokenomics" target="_blank" rel="noopener noreferrer" style={{ minHeight: 36 }}>Tokenomics ↗</a>
       </div>
     </section>
   );

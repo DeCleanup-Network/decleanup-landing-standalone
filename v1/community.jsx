@@ -272,18 +272,18 @@ function SiteFooter() {
           </div>
 
           <FooterCol title="Resources" links={[
-            ["Litepaper", "https://decleanup.net/litepaper"],
-            ["Tokenomics", "https://decleanup.net/tokenomics"],
-            ["Theory of change", "https://decleanup.net/toc"],
+            ["Litepaper", "https://www.decleanup.net/litepaper"],
+            ["Tokenomics", "https://www.decleanup.net/tokenomics"],
+            ["Theory of change", "https://www.decleanup.net/toc"],
             ["SDG alignment", "sdg.html"],
             ["Publications", "https://paragraph.com/@decleanupnet"],
           ]} />
           <FooterCol title="Technical" links={[
             ["GitHub", "https://github.com/DeCleanup-Network"],
-            ["Dev docs", "https://decleanup.net/docs"],
-            ["User guide", "https://decleanup.net/userguide"],
+            ["Dev docs", "https://www.decleanup.net/docs"],
+            ["User guide", "https://www.decleanup.net/userguide"],
             ["Terms of service", "terms.html"],
-            ["Privacy policy", "privacy.html"],
+            ["Privacy policy", "/privacy"],
           ]} />
           <FooterCol title="Support" links={[
             ["$cDCU governance (Gardens)", "https://app.gardens.fund/gardens/42220/0x6068dfc4f2aeca09d8d5845896f3aa76d0fe6960"],

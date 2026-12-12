@@ -528,7 +528,7 @@ function InvestorsSection() {
             DeCleanup Network tools turn real-world cleanup into independently verifiable, onchain impact, so climate funds, corporates and grant programs can fund outcomes they can audit, not promises. Live on Base + Celo.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 28 }}>
-            <a className="btn btn-primary" href="investors/">Read the investor brief</a>
+            <a className="btn btn-primary" href="/investors">Read the investor brief</a>
             <a className="btn btn-ghost" href={LINKS.support.mailtoInquiry}>Email support</a>
           </div>
           <p className="meta" style={{ color: "var(--ink-faint)", marginTop: 20, fontSize: 10, letterSpacing: "0.04em", maxWidth: 720, lineHeight: 1.5 }}>

@@ -35,7 +35,7 @@ function Masthead({ thesis }) {
 
       <p className="masthead-note">
         This memo covers only what the public landing page does not: market, business model, comparables and token framing.
-        For the product itself, how a cleanup becomes verified impact, see <a href="https://decleanup.net" style={{ color: "var(--green)", textDecoration: "none" }}>decleanup.net</a>.
+        For the product itself, how a cleanup becomes verified impact, see <a href="https://www.decleanup.net" style={{ color: "var(--green)", textDecoration: "none" }}>decleanup.net</a>.
       </p>
     </section>
   );
@@ -153,7 +153,7 @@ function MoatSection() {
         <div className="moat-tile"><div className="k">Audit-ready</div><p className="v">Every unit is geotagged, timestamped and independently checkable onchain.</p></div>
       </div>
 
-      <a className="xref" href="https://decleanup.net/#dmrv" target="_blank" rel="noopener noreferrer">
+      <a className="xref" href="https://www.decleanup.net/#dmrv" target="_blank" rel="noopener noreferrer">
         See the full dMRV verification flow on the main site
       </a>
       <p className="mono" style={{ fontSize: 10.5, color: "var(--ink-faint)", marginTop: 16, letterSpacing: "0.06em", lineHeight: 1.6 }}>
