@@ -306,7 +306,7 @@ button.btn.btn-primary.nav-cta, .btn-primary.nav-cta.btn {
 [data-palette="kraft"] .gate-tag { color: #5C3D00; border-color: color-mix(in oklch, var(--yellow) 65%, transparent); }
 
 /* ------- Logo wall ------- */
-.logo-wall { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.logo-wall { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
 .logo-cell { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 24px; min-height: 150px; border-right: 1px solid var(--line); background: var(--bg-elev); text-decoration: none; color: var(--ink); transition: background 0.2s; }
 .logo-cell:last-child { border-right: none; }
 .logo-cell:hover { background: var(--bg-elev-2); }

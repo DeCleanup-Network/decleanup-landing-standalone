@@ -85,6 +85,7 @@ function Footer() {
           <FooterAcc title="Connect" links={[
             ["Telegram", CONTACT.telegram],
             [`X ${CONTACT.handle}`, CONTACT.x],
+            [`Instagram ${CONTACT.handle}`, CONTACT.instagram],
             [`Farcaster ${CONTACT.handle}`, CONTACT.farcaster],
             ["GitHub", "https://github.com/DeCleanup-Network"],
             ["Email support", CONTACT.email],

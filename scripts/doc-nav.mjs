@@ -20,6 +20,7 @@ const GOVERNANCE_URL =
 const CONNECT_LINKS = [
   ["Telegram", "https://t.me/decentralizedcleanup", true],
   ["X @decleanupnet", "https://x.com/decleanupnet", true],
+  ["Instagram @decleanupnet", "https://www.instagram.com/decleanupnet/", true],
   ["Farcaster @decleanupnet", "https://farcaster.xyz/decleanupnet", true],
   ["GitHub", "https://github.com/DeCleanup-Network", true],
   ["support@decleanup.net", "mailto:support@decleanup.net", false],

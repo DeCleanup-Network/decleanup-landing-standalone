@@ -28,6 +28,7 @@ const CDCU_GOVERNANCE = {
 const LINKS = {
   social: {
     x: "https://x.com/decleanupnet",
+    instagram: "https://www.instagram.com/decleanupnet/",
     farcaster: "https://farcaster.xyz/decleanupnet",
     handle: "@decleanupnet",
   },

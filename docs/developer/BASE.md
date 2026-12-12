@@ -292,6 +292,7 @@ Full Celo reference: [CELO.md](./CELO.md)
 | Telegram | https://t.me/decentralizedcleanup |
 | Farcaster | https://farcaster.xyz/decleanupnet · **@decleanupnet** |
 | X | https://x.com/decleanupnet · **@decleanupnet** |
+| Instagram | https://www.instagram.com/decleanupnet/ · **@decleanupnet** |
 | GitHub org | https://github.com/DeCleanup-Network |
 | Giveth | https://giveth.io/project/decentralized-cleanup-network |
 

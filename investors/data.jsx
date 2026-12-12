@@ -179,17 +179,17 @@ const CONTACT = {
   inquiryMailto: "mailto:support@decleanup.net?subject=DeCleanup%20Network%20inquiry",
   telegram: "https://t.me/decentralizedcleanup",
   x: "https://x.com/decleanupnet",
+  instagram: "https://www.instagram.com/decleanupnet/",
   farcaster: "https://farcaster.xyz/decleanupnet",
   handle: "@decleanupnet",
 };
 
 // Backers, real public-good funders already in the brand.
 const BACKERS = [
-  { name: "Ethereum for the World", href: "https://fortheworld.eco", src: "public/backers/ethereum.svg", cap: "Ethereum for the World" },
+  { name: "Ethereum for the World", href: "https://fortheworld.eco", src: "public/backers/ethereum.svg?v=20261211d", cap: "Ethereum for the World" },
   { name: "Giveth", href: "https://giveth.io", src: "public/backers/giveth.svg", cap: "Giveth" },
-  { name: "Gitcoin", href: "https://www.gitcoin.co", src: "public/backers/gitcoin.svg", cap: "Gitcoin" },
+  { name: "Gitcoin", href: "https://www.gitcoin.co", src: "public/backers/gitcoin.svg?v=20261211b", cap: "Gitcoin" },
   { name: "Octant", href: "https://octant.app", src: "public/backers/octant.svg", wordmark: true },
-  { name: "OnlyDust", href: "https://onlydust.com", src: "public/backers/onlydust-logo.svg", wordmark: true },
 ];
 
 // Regulation timeline, confirmed dates only.

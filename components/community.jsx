@@ -274,6 +274,7 @@ function JoinSection({ onLaunch }) {
             </button>
             <a className="btn btn-ghost" href="https://t.me/decentralizedcleanup" target="_blank" rel="noopener noreferrer">Telegram</a>
             <a className="btn btn-ghost" href={LINKS.social.x} target="_blank" rel="noopener noreferrer">X {LINKS.social.handle}</a>
+            <a className="btn btn-ghost" href={LINKS.social.instagram} target="_blank" rel="noopener noreferrer">Instagram {LINKS.social.handle}</a>
           </div>
         </div>
 
@@ -308,6 +309,7 @@ function SiteFooter() {
               <div style={{ display: "flex", flexWrap: "wrap", gap: 18 }}>
                 <a className="footer-link" href="https://t.me/decentralizedcleanup" target="_blank" rel="noopener noreferrer">Telegram</a>
                 <a className="footer-link" href={LINKS.social.x} target="_blank" rel="noopener noreferrer">X {LINKS.social.handle}</a>
+                <a className="footer-link" href={LINKS.social.instagram} target="_blank" rel="noopener noreferrer">Instagram {LINKS.social.handle}</a>
                 <a className="footer-link" href={LINKS.social.farcaster} target="_blank" rel="noopener noreferrer">Farcaster {LINKS.social.handle}</a>
                 <a className="footer-link" href="https://github.com/DeCleanup-Network" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a className="footer-link" href={LINKS.support.mailto}>{LINKS.support.email}</a>
@@ -389,11 +391,10 @@ function BackedBySection() {
   // Theme-aware filter applied via CSS (.backers-grid img) — no per-logo overrides needed.
   // All sources are transparent-bg SVGs so they invert cleanly to white (dark theme) or black (kraft theme).
   const backers = [
-    { name: "Ethereum for the World", href: "https://fortheworld.eco",  src: "public/images/backers/ethereum.svg" },
+    { name: "Ethereum for the World", href: "https://fortheworld.eco",  src: "public/images/backers/ethereum.svg?v=20261211d" },
     { name: "Giveth",                  href: "https://giveth.io",         src: "public/images/backers/giveth.svg" },
-    { name: "Gitcoin",                 href: "https://www.gitcoin.co",    src: "public/images/backers/gitcoin.svg" },
+    { name: "Gitcoin",                 href: "https://www.gitcoin.co",    src: "public/images/backers/gitcoin.svg?v=20261211b" },
     { name: "Octant",                  href: "https://octant.app",        src: "public/images/backers/octant.svg",   wordmark: true },
-    { name: "OnlyDust",                href: "https://onlydust.com",      src: "public/images/backers/onlydust-logo.svg", wordmark: true },
   ];
   return (
     <section className="section" id="backed" style={{ paddingTop: "calc(var(--section-py) * 0.6)", paddingBottom: "calc(var(--section-py) * 0.6)" }}>
